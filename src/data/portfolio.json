@@ -1,0 +1,275 @@
+{
+  "meta": {
+    "siteName": "Hema Roselin S Portfolio",
+    "title": "Hema Roselin S | Developer Portfolio",
+    "description": "BCA graduate and developer passionate about building smart, real-world applications. Certified by Oracle, NPTEL, and Infosys with SAP ABAP internship experience."
+  },
+  "navigation": [
+    { "label": "Home", "path": "/" },
+    { "label": "About", "path": "/about" },
+    { "label": "Skills", "path": "/skills" },
+    { "label": "Projects", "path": "/projects" },
+    { "label": "Experience", "path": "/experience" },
+    { "label": "Certifications", "path": "/certifications" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "hero": {
+    "name": "Hema Roselin S",
+    "badge": "BCA Graduate · Available for Opportunities",
+    "title": "Developer & Tech Enthusiast",
+    "introduction": "A passionate BCA graduate from Don Bosco College, Yelagiri Hills, Tamil Nadu. I build smart, real-world applications, hold certifications from Oracle, NPTEL & Infosys, and bring hands-on enterprise experience from my SAP ABAP internship.",
+    "buttons": [
+      { "label": "View My Project", "type": "link", "path": "/projects", "variant": "primary" },
+      { "label": "Hire Me", "type": "link", "path": "/contact", "variant": "outline" }
+    ],
+    "stats": [
+      { "text": "BCA", "label": "Degree Completed" },
+      { "value": 5, "suffix": "", "label": "Certifications" },
+      { "text": "SAP", "label": "ABAP Internship" },
+      { "text": "OCI", "label": "Oracle AI Certified" }
+    ],
+    "codeSnippet": {
+      "className": "HemaRoselin",
+      "degree": "BCA",
+      "college": "Don Bosco College",
+      "location": "Tamil Nadu, India",
+      "skills": ["Python", "Java", "SAP ABAP", "HTML", "PostgreSQL", "MySQL"],
+      "certifiedBy": ["Oracle", "NPTEL", "Infosys"]
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Building solutions that make an impact",
+    "paragraphs": [
+      "Hi, I'm Hema Roselin S — a BCA graduate from Don Bosco College (Co-Ed), Yelagiri Hills, Tirupattur, Tamil Nadu. I am passionate about technology, problem-solving, and building applications that solve real-world challenges.",
+      "I completed a 15-day SAP ABAP internship at Purple Flow Technologies, where I gained hands-on experience in enterprise ERP systems, custom report development, and professional software practices under the mentorship of Mr. Arul Pandi M.",
+      "I hold certifications from Oracle, NPTEL (IIT Kharagpur), Infosys Springboard, and Great Learning — reflecting my commitment to continuous learning and growth.",
+      "My final year project — the Smart Mobile Shop Management System — is a full-stack application that replaces manual shop operations with a smart, automated digital platform."
+    ],
+    "highlights": [
+      "Python, Java & SAP ABAP Development",
+      "Full Stack Web Development",
+      "PostgreSQL & MySQL Databases",
+      "SAP GUI, SE38, SE80 & SE11",
+      "ALV Reports & Smart Forms",
+      "Oracle Cloud AI (OCI) Certified",
+      "Enterprise ERP Systems",
+      "Object-Oriented Programming"
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "What I know and use",
+    "categories": [
+      {
+        "name": "Programming",
+        "icon": "server",
+        "skills": ["Python", "Java", "SAP ABAP", "C"]
+      },
+      {
+        "name": "Web Technologies",
+        "icon": "layout",
+        "skills": ["HTML", "CSS", "JavaScript"]
+      },
+      {
+        "name": "Databases",
+        "icon": "database",
+        "skills": ["PostgreSQL", "MySQL", "SQL"]
+      },
+      {
+        "name": "SAP Tools",
+        "icon": "terminal",
+        "skills": ["SE38", "SE80", "SE11", "ALV Reports", "Smart Forms"]
+      },
+      {
+        "name": "Cloud & AI",
+        "icon": "cloud",
+        "skills": ["Oracle Cloud AI", "OCI Foundations"]
+      },
+      {
+        "name": "Core Concepts",
+        "icon": "brain",
+        "skills": ["OOP", "DBMS", "SDLC", "ERP Systems"]
+      }
+    ]
+  },
+  "projects": {
+    "title": "My Project",
+    "subtitle": "Final year project — full stack application",
+    "items": [
+      {
+        "id": "smart-mobile-shop",
+        "name": "Smart Mobile Shop Management System",
+        "description": "A comprehensive digital platform that modernizes traditional mobile shop operations. It replaces manual registers, paper bills, and spreadsheets with a centralized, automated, and intelligent management system — delivering real-time control over inventory, sales, repairs, and customer data.",
+        "problemSolved": "Traditional mobile shops rely entirely on manual methods — notebooks, paper bills, disconnected spreadsheets — leading to data inconsistency, no centralized records, slow repair tracking, and zero online presence. This system eliminates every one of those pain points with a single, unified platform.",
+        "features": [
+          "Customer Management & Purchase History",
+          "Real-Time Product Inventory Tracking",
+          "Mobile Repair Job Status Monitoring",
+          "Automated Sales & Stock Reports",
+          "Online Product Browsing & Ordering",
+          "Centralized Database — Zero Data Loss",
+          "Eliminates Manual Calculation Errors",
+          "Real-Time Business Decision Support"
+        ],
+        "technologies": ["Python", "Django", "PostgreSQL", "HTML", "CSS", "JavaScript"],
+        "architecture": "Web UI → Django → PostgreSQL",
+        "links": {
+          "liveDemo": null,
+          "github": null,
+          "caseStudy": null
+        },
+        "featured": true,
+        "gradient": "from-amber-500 to-orange-600"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Industry experience and internships",
+    "items": [
+      {
+        "position": "SAP ABAP Developer Intern",
+        "company": "Purple Flow Technologies · Tiruvannamalai, Tamil Nadu",
+        "duration": "12 May – 28 May 2025 · 15 Days",
+        "type": "Internship",
+        "mentor": "Mr. Arul Pandi M",
+        "responsibilities": [
+          "Completed a structured 15-day internship in SAP ABAP development at an IT consulting company specializing in SAP ERP solutions.",
+          "Developed classical reports, interactive reports, ALV grid reports, Smart Forms, and custom SAP Data Dictionary objects.",
+          "Practiced SAP GUI navigation, ERP architecture, and ABAP programming fundamentals.",
+          "Used ABAP Debugger, performance tuning, and unit testing inside a live SAP environment.",
+          "Gained exposure to BADIs, BAPIs, User Exits, and Transport Management System (TMS).",
+          "Developed professional teamwork, documentation, and enterprise software practices."
+        ],
+        "technologies": ["SAP ABAP", "SAP GUI", "SE38", "SE80", "SE11", "Smart Forms", "ALV Reports", "ERP Systems"]
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "subtitle": "Academic foundation in computer applications",
+    "items": [
+      {
+        "degree": "Bachelor of Computer Application (BCA)",
+        "institution": "Don Bosco College (Co-Ed), Yelagiri Hills, Tirupattur, Tamil Nadu",
+        "duration": "BCA Graduate · 2025",
+        "coursework": [
+          "Programming in Java",
+          "Database Management Systems",
+          "Object-Oriented Programming",
+          "Software Engineering",
+          "Web Technologies",
+          "ERP Systems"
+        ]
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications",
+    "subtitle": "Credentials from Oracle, NPTEL, Infosys, and more",
+    "items": [
+      {
+        "name": "OCI 2025 Certified AI Foundations Associate",
+        "provider": "Oracle University",
+        "issueDate": "August 04, 2025",
+        "credentialId": "102159812OCI25AICFA",
+        "validUntil": "August 2027",
+        "credentialUrl": null
+      },
+      {
+        "name": "Programming In Java",
+        "provider": "NPTEL · IIT Kharagpur",
+        "issueDate": "Jan – Apr 2025",
+        "credentialId": "NPTEL25CS57S1258300194",
+        "detail": "12-week course · Score: 55% · Assignments: 15.81/25 · Exam: 39/75",
+        "credentialUrl": null
+      },
+      {
+        "name": "Object Oriented Programming using Python",
+        "provider": "Infosys Springboard",
+        "issueDate": "September 24, 2024",
+        "detail": "Infosys Limited · ETA Division",
+        "credentialUrl": null
+      },
+      {
+        "name": "HTML Tutorial",
+        "provider": "Great Learning Academy",
+        "issueDate": "December 2023",
+        "credentialId": "WQPPSCIN",
+        "detail": "Verify Code: WQPPSCIN",
+        "credentialUrl": null
+      },
+      {
+        "name": "SAP ABAP Internship Certificate",
+        "provider": "Purple Flow Technologies",
+        "issueDate": "12 May – 28 May 2025",
+        "detail": "BCA Curriculum · Don Bosco College · Supervisor: Dr. Jayamary A",
+        "credentialUrl": null
+      }
+    ]
+  },
+  "caseStudies": {
+    "title": "Case Studies",
+    "subtitle": "Deep dive into my final year project",
+    "items": [
+      {
+        "id": "smart-mobile-shop",
+        "projectName": "Smart Mobile Shop Management System",
+        "problem": "Traditional mobile shops rely on notebooks, paper bills, and disconnected spreadsheets — causing data inconsistency, no centralized records, slow repair tracking, and no online presence for customers.",
+        "solution": "Built a full-stack Smart Mobile Shop Management System using Python and Django with PostgreSQL, replacing manual operations with a centralized platform for inventory, sales, repairs, customer data, and online ordering.",
+        "architecture": "Web UI (HTML/CSS/JS) → Django → PostgreSQL",
+        "challenges": [
+          "Designing a unified database schema for inventory, sales, and repairs",
+          "Replacing manual billing and stock tracking workflows",
+          "Building intuitive interfaces for shop owners and staff",
+          "Enabling online product browsing and ordering features"
+        ],
+        "results": [
+          "Centralized all shop operations in one digital platform",
+          "Eliminated manual calculation errors and data loss",
+          "Enabled real-time inventory and repair status tracking",
+          "Delivered automated sales and stock reports for business decisions"
+        ],
+        "technologies": ["Python", "Django", "PostgreSQL", "HTML", "CSS", "JavaScript"]
+      }
+    ]
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Technical articles and learning notes",
+    "items": []
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "I am actively looking for opportunities where I can contribute, grow, and make an impact",
+    "info": {
+      "email": "hemaroselin99@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/hema-s",
+      "github": null,
+      "portfolio": null
+    },
+    "form": {
+      "fields": [
+        { "name": "name", "label": "Name", "type": "text", "placeholder": "Your name", "required": true },
+        { "name": "email", "label": "Email", "type": "email", "placeholder": "your@email.com", "required": true },
+        { "name": "message", "label": "Message", "type": "textarea", "placeholder": "Tell me about the opportunity...", "required": true }
+      ],
+      "submitLabel": "Send Message"
+    }
+  },
+  "footer": {
+    "tagline": "BCA Graduate · Don Bosco College, Yelagiri Hills, Tamil Nadu — passionate about technology and building real-world solutions.",
+    "quickLinks": [
+      { "label": "Projects", "path": "/projects" },
+      { "label": "Experience", "path": "/experience" },
+      { "label": "Certifications", "path": "/certifications" },
+      { "label": "Contact", "path": "/contact" }
+    ],
+    "social": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/hema-s", "icon": "linkedin" },
+      { "label": "Email", "url": "mailto:hemaroselin99@gmail.com", "icon": "mail" }
+    ],
+    "copyright": "Hema Roselin S. All rights reserved."
+  }
+}
